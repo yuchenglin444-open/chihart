@@ -12,3 +12,6 @@ node_modules/
 
 # generated member QR codes (rebuilt by scripts/generate-qr.mjs)
 public/qr/*.png
+
+# Local working notes and original member submission files (not for GitHub Pages)
+.kgpaa/

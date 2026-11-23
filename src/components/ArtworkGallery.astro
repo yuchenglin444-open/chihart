@@ -37,7 +37,7 @@ const items = rawItems.map((item) => ({ ...item, src: artworkSrc(item.src) }));
         />
       </button>
       {item.caption && (
-        <figcaption class="px-4 py-3 text-sm text-[var(--color-muted)]">{item.caption}</figcaption>
+        <figcaption class="whitespace-pre-line px-4 py-3 text-left text-sm leading-relaxed text-[var(--color-muted)]">{item.caption}</figcaption>
       )}
     </figure>
   ))}

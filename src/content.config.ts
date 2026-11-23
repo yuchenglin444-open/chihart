@@ -5,6 +5,14 @@ const workSchema = z.object({
   src: z.string(),
   titleZh: z.string(),
   titleEn: z.string(),
+  mediaZh: z.string().optional(),
+  mediaEn: z.string().optional(),
+  size: z.string().optional(),
+  year: z.string().optional(),
+  noteZh: z.string().optional(),
+  noteEn: z.string().optional(),
+  statementZh: z.string().optional(),
+  statementEn: z.string().optional(),
 });
 
 const news = defineCollection({
