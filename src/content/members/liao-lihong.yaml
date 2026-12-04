@@ -2,27 +2,77 @@ order: 11
 nameZh: "廖麗紅"
 nameEn: "Liao Li-hong"
 lineName: "廖麗紅"
-titleZh: 【待補】
-titleEn: "[TBD]"
-bioZh: 【待補】
-bioEn: "[TBD]"
-educationZh: 【待補】
-educationEn: "[TBD]"
-awardsZh: 【待補】
-awardsEn: "[TBD]"
-exhibitionsZh: 【待補】
-exhibitionsEn: "[TBD]"
+titleZh: 理事
+titleEn: Director
+bioZh: |
+  1963年生籍貫高雄，長期鑽研粉彩創作，素描、水彩、油畫領域亦有涉獵；自2025年起師承陳嬋娟老師學習膠彩，曾任高雄市美術推廣協會理事，現任高雄市膠彩藝術發展協會理事。
+bioEn: |
+  Born in 1963 in Kaohsiung. She has long devoted herself to pastel painting and has also explored sketching, watercolor, and oil painting. Since 2025 she has studied gouache (jiaocai) with teacher Chen Chan-juan. She previously served as a director of the Kaohsiung Fine Arts Promotion Association and currently serves as a director of the Kaohsiung Gouache Painting Arts Association.
+educationZh: |
+  師承：自2025年起師承陳嬋娟老師學習膠彩
+educationEn: |
+  Teacher: studied gouache (jiaocai) with teacher Chen Chan-juan since 2025
+awardsZh: |
+  2019年至2024年參加PAPAT臺灣粉彩藝術推廣協會網上季賽多次入選
+  2019年第四屆臺灣粉彩藝術獎公開賽入圍
+  2019年海南八九藝術粉畫世界優秀作品線上展入選
+  2020年7月 海南八九藝術粉畫世界優秀作品線上展入選
+  2020年11月 「夢想珠海」第二屆珠海國際粉畫線上邀請展入選
+  2020年11月第五屆臺灣粉彩藝術獎公開賽入選
+  2022年1月台灣、寧波、西班牙粉繪畫線上比賽入選
+  2023年PAPAT第八屆粉彩藝術獎公開賽線上展特優
+  2023年PAPAT第八屆粉彩藝術獎公開賽佳作
+awardsEn: |
+  2019–2024, PAPAT Taiwan Pastel Art Promotion Association online quarterly competitions, selected multiple times
+  2019, 4th Taiwan Pastel Art Award open competition, shortlisted
+  2019, Hainan 89 Art World Pastel Excellent Works Online Exhibition, selected
+  July 2020, Hainan 89 Art World Pastel Excellent Works Online Exhibition, selected
+  November 2020, “Dream Zhuhai” 2nd Zhuhai International Pastel Online Invitational Exhibition, selected
+  November 2020, 5th Taiwan Pastel Art Award open competition, selected
+  January 2022, Taiwan–Ningbo–Spain pastel painting online competition, selected
+  2023, PAPAT 8th Pastel Art Award open competition online exhibition, Excellence Award
+  2023, PAPAT 8th Pastel Art Award open competition, Merit Award
+exhibitionsZh: |
+  自2018年起多次參與國內聯展，並於2020 年舉辦個展；2023年油畫作品於日本參與聯展，2025年於加拿大參與膠彩聯展。
+exhibitionsEn: |
+  Since 2018 she has taken part in numerous group exhibitions in Taiwan and held a solo exhibition in 2020. In 2023 her oil paintings were shown in a group exhibition in Japan, and in 2025 she took part in a gouache (jiaocai) group exhibition in Canada.
 contactZh: 【待補】
 contactEn: "[TBD]"
 portrait: /images/placeholders/placeholder-portrait-01.svg
 published: true
 works:
-  - src: /gallery/Painting/535994327_122102205350978917_4002081320460654760_n.jpg
-    titleZh: 作品（作者【待補】）
-    titleEn: "Work (artist [TBD])"
-  - src: /gallery/Painting/559222917_122120642138978917_7247984030106434783_n.jpg
-    titleZh: 作品（作者【待補】）
-    titleEn: "Work (artist [TBD])"
-  - src: /gallery/Painting/571167766_122124220592978917_6842107543266501649_n.jpg
-    titleZh: 作品（作者【待補】）
-    titleEn: "Work (artist [TBD])"
+  - src: /images/members/liao-lihong/corner-and-kiwi.jpg
+    titleZh: corner & kiwi
+    titleEn: "corner & kiwi"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
+    size: 31.5 × 41 cm
+    year: "2025"
+  - src: /images/members/liao-lihong/suiyue-jinghao.jpg
+    titleZh: 歲月靜好
+    titleEn: "Peaceful Days (歲月靜好)"
+    mediaZh: 膠彩、絹
+    mediaEn: "Gouache (jiaocai) on silk"
+    size: 30 × 38 cm
+    year: "2025"
+  - src: /images/members/liao-lihong/pan.jpg
+    titleZh: 盼
+    titleEn: "Longing (盼)"
+    mediaZh: 粉彩
+    mediaEn: "Pastel"
+    size: 38 × 54 cm
+    year: "2026"
+  - src: /images/members/liao-lihong/fanghua-canying.jpg
+    titleZh: 芳華燦映
+    titleEn: "Radiant Blossoms (芳華燦映)"
+    mediaZh: 粉彩
+    mediaEn: "Pastel"
+    size: 38 × 54 cm
+    year: "2026"
+  - src: /images/members/liao-lihong/benfang-de-xuanlv.jpg
+    titleZh: 奔放的旋律
+    titleEn: "Unrestrained Melody (奔放的旋律)"
+    mediaZh: 粉彩
+    mediaEn: "Pastel"
+    size: 54 × 38 cm
+    year: "2025"
