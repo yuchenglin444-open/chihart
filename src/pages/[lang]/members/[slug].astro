@@ -105,7 +105,11 @@ const works = d.works.map((work) => {
       <div class="wrap py-16" data-reveal>
         <h2 class="text-3xl">{t.members.worksLabel}</h2>
         <div class="mt-8">
-          <ArtworkGallery items={works} group={`member-${entry.id}`} />
+          {works.length > 0 ? (
+            <ArtworkGallery items={works} group={`member-${entry.id}`} />
+          ) : (
+            <p class="text-[var(--color-ink-soft)]">{lang === 'zh' ? '【待補】' : '[TBD]'}</p>
+          )}
         </div>
       </div>
     </section>
