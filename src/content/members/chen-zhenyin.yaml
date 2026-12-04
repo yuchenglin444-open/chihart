@@ -2,27 +2,109 @@ order: 19
 nameZh: "陳貞吟"
 nameEn: "Chen Zhen-yin"
 lineName: "陳貞吟"
-titleZh: 【待補】
-titleEn: "[TBD]"
-bioZh: 【待補】
-bioEn: "[TBD]"
+titleZh: 理事
+titleEn: Director
+bioZh: |
+  台灣南美會會員
+  台南市藝術家協會永久會員
+  台南市國畫研究會會員
+  高雄市膠彩藝術發展協會理事
+  宥逢室內裝修空間設計負責人
+bioEn: |
+  Member, Taiwan Nanmei Society
+  Permanent member, Tainan Artists Association
+  Member, Tainan Chinese Painting Research Association
+  Director, Kaohsiung Gouache Painting Arts Association
+  Head of Youfeng Interior Renovation and Spatial Design
 educationZh: 【待補】
 educationEn: "[TBD]"
-awardsZh: 【待補】
-awardsEn: "[TBD]"
-exhibitionsZh: 【待補】
-exhibitionsEn: "[TBD]"
+awardsZh: |
+  1987 南美展第 35 屆入選
+  1988 南美展第 36 屆優選
+  1988 臺灣省第 42 屆全省美術展覽會國畫入選
+  1989 國立國父紀念館第 17 屆全國青年書畫展第三名（私人收藏）
+  1992 臺灣省第 46 屆全省美術展覽會國畫入選
+  1992 中華民國第 13 屆全國美術展覽評定入選
+  1992 南美展第 40 屆 入選
+  1993 南美展第 41 屆 佳作
+  1993 陸軍第 22 屆文藝金獅獎佳作
+  1993 國軍第 29 屆文藝金像獎佳作
+  1993 南瀛美展第 7 屆佳作
+  1993 臺灣省第 48 屆全省美術展覽會國畫入選
+  1993 軍管區海岸巡防司令部 83 年度文藝金環獎競賽銅環獎
+  1994 南美展第 42 屆郭柏川獎（私人收藏）
+  1994 高雄市美展第 11 屆入選
+  1995 高雄市美展第 12 屆第二名（高雄美術館收藏）
+  1995 臺灣省第 49 屆全省美術展覽會國畫入選
+  1995 臺灣省第 50 屆全省美術展覽會國畫入選
+  2001 第四屆海內外婦女創業楷模
+  2025 NPO法人第26屆國際書畫交流會 金賞獎
+awardsEn: |
+  1987, 35th Nanmei Exhibition, Selected
+  1988, 36th Nanmei Exhibition, Honorable Mention
+  1988, 42nd Taiwan Provincial Fine Arts Exhibition, Chinese painting, Selected
+  1989, 17th National Youth Calligraphy and Painting Exhibition, National Dr. Sun Yat-sen Memorial Hall, Third Prize (private collection)
+  1992, 46th Taiwan Provincial Fine Arts Exhibition, Chinese painting, Selected
+  1992, 13th National Fine Arts Exhibition, Republic of China, Selected
+  1992, 40th Nanmei Exhibition, Selected
+  1993, 41st Nanmei Exhibition, Merit Award
+  1993, 22nd Army Literary and Arts Golden Lion Award, Merit Award
+  1993, 29th Armed Forces Literary and Arts Golden Statue Award, Merit Award
+  1993, 7th Nanying Art Exhibition, Merit Award
+  1993, 48th Taiwan Provincial Fine Arts Exhibition, Chinese painting, Selected
+  1993, Coast Guard Command, Military Police District, FY 83 Literary and Arts Golden Ring Award, Bronze Ring
+  1994, 42nd Nanmei Exhibition, Kuo Po-chuan Award (private collection)
+  1994, 11th Kaohsiung City Art Exhibition, Selected
+  1995, 12th Kaohsiung City Art Exhibition, Second Prize (collected by the Kaohsiung Museum of Fine Arts)
+  1995, 49th Taiwan Provincial Fine Arts Exhibition, Chinese painting, Selected
+  1995, 50th Taiwan Provincial Fine Arts Exhibition, Chinese painting, Selected
+  2001, 4th Model Women Entrepreneurs, Domestic and Overseas
+  2025, 26th International Calligraphy and Painting Exchange Association (NPO), Gold Award
+exhibitionsZh: |
+  2015 台南市文化創意產業園區個展
+  2024 台南市歸仁文化中心個展
+  2025 威尼斯雙年展
+exhibitionsEn: |
+  2015, solo exhibition, Tainan Cultural and Creative Park
+  2024, solo exhibition, Guiren Cultural Center, Tainan
+  2025, Venice Biennale
 contactZh: 【待補】
 contactEn: "[TBD]"
-portrait: /images/placeholders/placeholder-portrait-01.svg
+portrait: /images/members/chen-zhenyin/portrait.jpg
 published: true
 works:
-  - src: /gallery/Painting/587780963_122129181170978917_225719677556356874_n.jpg
-    titleZh: 作品（作者【待補】）
-    titleEn: "Work (artist [TBD])"
-  - src: /gallery/Painting/593894891_122131599560978917_5162949259025275740_n.jpg
-    titleZh: 作品（作者【待補】）
-    titleEn: "Work (artist [TBD])"
-  - src: /gallery/Painting/634966359_122158950572978917_1425895078339173916_n.jpg
-    titleZh: 作品（作者【待補】）
-    titleEn: "Work (artist [TBD])"
+  - src: /images/members/chen-zhenyin/denglong-gaogao-gua.jpg
+    titleZh: 燈籠高高掛
+    titleEn: "Lanterns Hanging High (燈籠高高掛)"
+    mediaZh: 水墨紙本
+    mediaEn: "Ink on paper"
+    size: 106 × 224 cm
+    year: "1995"
+  - src: /images/members/chen-zhenyin/chen.jpg
+    titleZh: 晨
+    titleEn: "Morning (晨)"
+    mediaZh: 彩墨紙本
+    mediaEn: "Ink and color on paper"
+    size: 70 × 100 cm
+    year: "2023"
+  - src: /images/members/chen-zhenyin/wusheng-de-huixiang.jpg
+    titleZh: 無聲的迴響
+    titleEn: "Silent Echo (無聲的迴響)"
+    mediaZh: 礦岩膠彩
+    mediaEn: "Mineral-pigment gouache (jiaocai)"
+    size: 30F
+    year: "2025"
+  - src: /images/members/chen-zhenyin/xiangyang-huakai.jpg
+    titleZh: 向陽花開
+    titleEn: "Sunflowers Blooming Toward the Sun (向陽花開)"
+    mediaZh: 礦岩膠彩
+    mediaEn: "Mineral-pigment gouache (jiaocai)"
+    size: 106 × 106 cm
+    year: "2026"
+  - src: /images/members/chen-zhenyin/suiyue-youxiang.jpg
+    titleZh: 歲月幽香
+    titleEn: "Subtle Fragrance of the Years (歲月幽香)"
+    mediaZh: 礦岩膠彩，銀箔，金箔
+    mediaEn: "Mineral-pigment gouache (jiaocai), silver leaf, gold leaf"
+    size: 30P
+    year: "2026"
