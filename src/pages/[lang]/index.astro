@@ -5,6 +5,7 @@ import ArtTile from '../../components/ArtTile.astro';
 import { ui, localizedPath, isLang, asset } from '../../i18n/ui';
 import { artworkSrc, artworkAlt } from '../../lib/media';
 import { featuredPaintings } from '../../lib/photos';
+import { isPlaceholder, withoutPlaceholderSentences } from '../../lib/placeholders';
 
 export function getStaticPaths() {
   return [{ params: { lang: 'zh' } }, { params: { lang: 'en' } }];
@@ -26,7 +27,9 @@ const current =
     .sort((a, b) => (b.data.startDate?.valueOf() ?? 0) - (a.data.startDate?.valueOf() ?? 0))[0] ?? exhibitions[0];
 
 const featuredWorks = featuredPaintings().slice(0, 6);
-const workCaption = t.home.worksCaption;
+const workCaption = isPlaceholder(t.home.worksCaption) ? '' : t.home.worksCaption;
+const heroSub = withoutPlaceholderSentences(t.home.heroSub);
+const worksSub = withoutPlaceholderSentences(t.home.worksSub);
 
 const formatDate = (d: Date) =>
   d.toLocaleDateString(lang === 'zh' ? 'zh-TW' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' });
@@ -38,7 +41,7 @@ const formatDate = (d: Date) =>
       <div data-reveal>
         <span class="eyebrow">{t.home.heroKicker}</span>
         <h1 class="mt-6 text-4xl leading-[1.15] sm:text-5xl md:text-6xl">{t.home.heroTitle}</h1>
-        <p class="mt-7 max-w-xl text-lg leading-relaxed text-[var(--color-ink-soft)] sm:text-xl">{t.home.heroSub}</p>
+        <p class="mt-7 max-w-xl text-lg leading-relaxed text-[var(--color-ink-soft)] sm:text-xl">{heroSub}</p>
         <div class="mt-9 flex flex-wrap items-center gap-4">
           <a href={localizedPath('/exhibitions', lang)} class="btn btn-primary">{t.cta.viewExhibitions}</a>
           <a href={localizedPath('/members', lang)} class="btn btn-ghost">{t.cta.viewMembers}</a>
@@ -112,7 +115,7 @@ const formatDate = (d: Date) =>
       <div data-reveal>
         <span class="eyebrow">{t.home.worksEyebrow}</span>
         <h2 class="mt-4 text-3xl sm:text-4xl">{t.home.worksTitle}</h2>
-        <p class="mt-4 max-w-2xl text-[var(--color-ink-soft)]">{t.home.worksSub}</p>
+        <p class="mt-4 max-w-2xl text-[var(--color-ink-soft)]">{worksSub}</p>
       </div>
       <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-lightbox-group="home-featured">
         {featuredWorks.map((src, i) => (

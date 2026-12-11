@@ -7,6 +7,7 @@ import JoinUs from '../components/JoinUs.astro';
 import Lightbox from '../components/Lightbox.astro';
 import { ui, org, asset, type Lang } from '../i18n/ui';
 import { DEFAULT_ARTWORK, DEFAULT_ARTWORK_ALT } from '../lib/media';
+import { isPlaceholder, withoutPlaceholderSentences } from '../lib/placeholders';
 
 interface Props {
   lang: Lang;
@@ -20,7 +21,7 @@ const compactNav = page !== '/';
 const t = ui[lang];
 const siteName = lang === 'zh' ? org.nameZh : `${org.nameEn} (${org.abbr})`;
 const pageTitle = title ? `${title}｜${siteName}` : siteName;
-const desc = description ?? t.footer.tagline;
+const desc = (description && !isPlaceholder(description) ? withoutPlaceholderSentences(description) : '') || t.footer.tagline;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 ---
 

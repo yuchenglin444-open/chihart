@@ -1,5 +1,6 @@
 ---
 import { ui, navItems, org, type Lang } from '../i18n/ui';
+import { isPlaceholder } from '../lib/placeholders';
 
 interface Props { lang: Lang; flushTop?: boolean; }
 const { lang, flushTop = false } = Astro.props;
@@ -35,10 +36,12 @@ const year = 2026;
         <span class="block text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-muted)]">{t.footer.emailLabel}</span>
         <a href={`mailto:${org.email}`} class="link-underline">{org.email}</a>
       </p>
+      {!isPlaceholder(address) && (
       <p class="mt-4 text-base text-[var(--color-ink-soft)]">
         <span class="block text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-muted)]">{t.footer.addressLabel}</span>
         {address}
       </p>
+      )}
     </div>
   </div>
 

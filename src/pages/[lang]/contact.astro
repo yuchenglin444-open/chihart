@@ -1,4 +1,5 @@
 ---
+import { isPlaceholder } from '../../lib/placeholders';
 import Layout from '../../layouts/Layout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import { ui, org, isLang } from '../../i18n/ui';
@@ -21,9 +22,11 @@ const address = lang === 'zh' ? org.addressZh : org.addressEn;
       <h2 class="text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-ochre)]">{t.contact.emailLabel}</h2>
       <a href={`mailto:${org.email}`} class="mt-4 block break-all text-xl leading-snug link-underline sm:text-2xl">{org.email}</a>
     </article>
+    {!isPlaceholder(address) && (
     <article class="min-w-0 rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)] p-6 sm:p-8" data-reveal data-reveal-delay="1">
       <h2 class="text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-ochre)]">{t.contact.addressLabel}</h2>
       <p class="mt-4 text-2xl text-[var(--color-ink-soft)]">{address}</p>
     </article>
+    )}
   </section>
 </Layout>

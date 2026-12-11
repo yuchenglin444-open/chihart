@@ -2,6 +2,7 @@
 import Layout from '../../../layouts/Layout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
 import { ui, localizedPath, asset, isLang } from '../../../i18n/ui';
+import { isPlaceholder } from '../../../lib/placeholders';
 
 export function getStaticPaths() {
   return [{ params: { lang: 'zh' } }, { params: { lang: 'en' } }];
@@ -23,14 +24,16 @@ const slots = Array.from({ length: 8 }, (_, i) => i);
       {slots.map((i) => (
         <article class="overflow-hidden rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)]" data-reveal data-reveal-delay={String((i % 4) + 1)}>
           <div class="aspect-[4/5] bg-[var(--color-azurite-soft)]">
-            <img src={asset('/images/placeholders/placeholder-portrait-01.svg')} alt={t.officers.vacant} class="h-full w-full object-cover" />
+            <img src={asset('/images/placeholders/placeholder-portrait-01.svg')} alt="" class="h-full w-full object-cover" />
           </div>
+          {(!isPlaceholder(t.officers.vacant)) && (
           <div class="p-5">
             <p class="text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-ochre)]">{t.officers.titleLabel}</p>
             <p class="mt-1 text-[var(--color-ink-soft)]">{t.officers.vacant}</p>
             <p class="mt-4 text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-ochre)]">{t.officers.nameLabel}</p>
             <p class="mt-1 text-xl">{t.officers.vacant}</p>
           </div>
+          )}
         </article>
       ))}
     </div>

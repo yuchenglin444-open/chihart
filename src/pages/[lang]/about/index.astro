@@ -3,6 +3,7 @@ import Layout from '../../../layouts/Layout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
 import { ui, org, localizedPath, asset, isLang } from '../../../i18n/ui';
 import { DEFAULT_ARTWORK, artworkAlt } from '../../../lib/media';
+import { isPlaceholder, withoutPlaceholderSentences } from '../../../lib/placeholders';
 
 export function getStaticPaths() {
   return [{ params: { lang: 'zh' } }, { params: { lang: 'en' } }];
@@ -22,7 +23,7 @@ const t = ui[lang];
       <span class="eyebrow">{org.nameZh}</span>
       <h2 class="mt-4 text-3xl">{t.about.introTitle}</h2>
       <div class="mt-6 space-y-4 text-lg text-[var(--color-ink-soft)]">
-        {t.about.intro.map((p) => <p>{p}</p>)}
+        {t.about.intro.map((p) => withoutPlaceholderSentences(p)).filter(Boolean).map((p) => <p>{p}</p>)}
       </div>
     </div>
     <div class="overflow-hidden rounded-[2px] border border-[var(--color-line)]" data-reveal data-reveal-delay="1">
@@ -36,13 +37,13 @@ const t = ui[lang];
       <p class="mt-5 max-w-3xl text-lg text-[var(--color-ink-soft)]">
         {t.about.registration}<a href={localizedPath('/news/official-registration', lang)} class="link-underline">{t.about.registrationLink}</a>{lang === 'zh' ? '。' : '.'}
       </p>
-      <p class="mt-4 max-w-3xl text-lg text-[var(--color-ink-soft)]">{t.about.story}</p>
+      {!isPlaceholder(t.about.story) && <p class="mt-4 max-w-3xl text-lg text-[var(--color-ink-soft)]">{t.about.story}</p>}
     </div>
   </section>
 
   <section class="wrap py-16" data-reveal>
     <h2 class="text-3xl">{t.about.officersTitle}</h2>
-    <p class="mt-5 max-w-3xl text-lg text-[var(--color-ink-soft)]">{t.about.officersLede}</p>
+    {withoutPlaceholderSentences(t.about.officersLede) && <p class="mt-5 max-w-3xl text-lg text-[var(--color-ink-soft)]">{withoutPlaceholderSentences(t.about.officersLede)}</p>}
     <a href={localizedPath('/about/officers', lang)} class="btn btn-primary mt-8">{t.about.officersCta}</a>
   </section>
 </Layout>

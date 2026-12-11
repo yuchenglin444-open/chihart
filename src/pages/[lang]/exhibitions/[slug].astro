@@ -4,6 +4,7 @@ import Layout from '../../../layouts/Layout.astro';
 import ArtworkGallery from '../../../components/ArtworkGallery.astro';
 import { ui, localizedPath, asset, isLang } from '../../../i18n/ui';
 import { artworkSrc, artworkAlt } from '../../../lib/media';
+import { isPlaceholder } from '../../../lib/placeholders';
 
 export async function getStaticPaths() {
   const items = await getCollection('exhibitions');
@@ -116,9 +117,11 @@ const documentSections = d.documents.map((section) => ({
     </section>
     )}
 
+    {!isPlaceholder(related) && (
     <section class="wrap py-16" data-reveal>
       <h2 class="text-3xl">{t.exhibitions.relatedLabel}</h2>
       <p class="mt-4 max-w-2xl text-lg text-[var(--color-ink-soft)]">{related}</p>
     </section>
+    )}
   </article>
 </Layout>
