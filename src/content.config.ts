@@ -15,6 +15,18 @@ const workSchema = z.object({
   statementEn: z.string().optional(),
 });
 
+const documentSchema = z.object({
+  src: z.string(),
+  titleZh: z.string(),
+  titleEn: z.string(),
+});
+
+const documentSectionSchema = z.object({
+  headingZh: z.string(),
+  headingEn: z.string(),
+  items: z.array(documentSchema).min(1),
+});
+
 const news = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/news' }),
   schema: z.object({
@@ -74,6 +86,7 @@ const exhibitions = defineCollection({
     summaryEn: z.string(),
     hero: z.string(),
     artworks: z.array(workSchema).default([]),
+    documents: z.array(documentSectionSchema).default([]),
     relatedEventsZh: z.string(),
     relatedEventsEn: z.string(),
   }),
