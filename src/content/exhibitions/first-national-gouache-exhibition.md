@@ -2,6 +2,7 @@
 titleZh: 首屆全國膠彩畫大展
 titleEn: First National Gouache Painting Exhibition
 status: current
+startDate: 2027-03-10
 dateLabelZh: 民國116年3月10日（三）至3月16日（二）（2027年3月10日至3月16日）；3月15日（一）休館
 dateLabelEn: "10–16 March 2027 (ROC year 116); closed Monday 15 March"
 venueZh: 國立臺灣藝術教育館　第一、二、三展覽廳暨生活美學展覽館

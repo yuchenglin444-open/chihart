@@ -20,7 +20,10 @@ const news = (await getCollection('news')).sort(
 ).slice(0, 3);
 
 const exhibitions = await getCollection('exhibitions');
-const current = exhibitions.find((item) => item.data.status === 'current') ?? exhibitions[0];
+const current =
+  exhibitions
+    .filter((item) => item.data.status === 'current')
+    .sort((a, b) => (b.data.startDate?.valueOf() ?? 0) - (a.data.startDate?.valueOf() ?? 0))[0] ?? exhibitions[0];
 
 const featuredWorks = featuredPaintings().slice(0, 6);
 const workCaption = t.home.worksCaption;
@@ -65,7 +68,7 @@ const formatDate = (d: Date) =>
       <div class="mt-10 grid gap-6 md:grid-cols-3">
         {news.map((item, i) => (
           <a
-            href={localizedPath(`/news/${item.id}`, lang)}
+            href={localizedPath((lang === 'zh' ? item.data.linkZh : item.data.linkEn) ?? `/news/${item.id}`, lang)}
             class="card-hover group block overflow-hidden rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)]"
             data-reveal
             data-reveal-delay={String((i % 3) + 1)}

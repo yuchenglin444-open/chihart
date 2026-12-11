@@ -77,6 +77,14 @@ const formatDate = (d: Date) =>
         ) : (
           <Content />
         )}
+            {(lang === 'zh' ? entry.data.linkZh : entry.data.linkEn) && (
+              <a
+                href={localizedPath((lang === 'zh' ? entry.data.linkZh : entry.data.linkEn)!, lang)}
+                class="link-underline mt-8 inline-block"
+              >
+                {(lang === 'zh' ? entry.data.linkLabelZh : entry.data.linkLabelEn) ?? t.cta.learnMore} →
+              </a>
+            )}
       </div>
     </div>
   </article>

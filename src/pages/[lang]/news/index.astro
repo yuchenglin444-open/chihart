@@ -32,7 +32,7 @@ const formatDate = (d: Date) =>
         const summary = lang === 'zh' ? item.data.summaryZh : item.data.summaryEn;
         return (
           <a
-            href={localizedPath(`/news/${item.id}`, lang)}
+            href={localizedPath((lang === 'zh' ? item.data.linkZh : item.data.linkEn) ?? `/news/${item.id}`, lang)}
             class="card-hover group overflow-hidden rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)]"
             data-reveal
             data-reveal-delay={String((i % 2) + 1)}
