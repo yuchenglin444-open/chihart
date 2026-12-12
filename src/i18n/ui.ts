@@ -102,6 +102,10 @@ interface Dict {
     lede: string;
     currentTitle: string;
     pastTitle: string;
+    previousTitle: string;
+    previousLede: string;
+    detailsLabel: string;
+    artistsLabel: string;
     pastEmpty: string;
     pastPlaceholderTitle: string;
     pastPlaceholderDate: string;
@@ -241,6 +245,10 @@ export const ui: Record<Lang, Dict> = {
       lede: '當期展覽與過往展覽紀錄。日期、主辦單位與作品說明若尚未確認，會標示【待補】或【待確認】。',
       currentTitle: '本期展覽',
       pastTitle: '歷屆展覽',
+      previousTitle: '過往展覽',
+      previousLede: '協會與會員曾參與的展覽紀錄，依時間由新到舊排列。',
+      detailsLabel: '展覽簡章',
+      artistsLabel: '參展藝術家',
       pastEmpty: '以下為歷屆展覽的占位卡片，實際展覽名稱、日期與地點【待補】。',
       pastPlaceholderTitle: '【待補】展覽名稱',
       pastPlaceholderDate: '【待補】',
@@ -381,6 +389,10 @@ export const ui: Record<Lang, Dict> = {
       lede: 'Current and past exhibitions. Unconfirmed dates, organizers or artwork notes are marked [TBD] or [To be confirmed].',
       currentTitle: 'Current exhibition',
       pastTitle: 'Archive',
+      previousTitle: 'Previous Exhibitions',
+      previousLede: 'Past exhibitions, newest first.',
+      detailsLabel: 'Exhibition details',
+      artistsLabel: 'Participating artists',
       pastEmpty: 'Placeholder cards for past exhibitions. Official titles, dates and venues remain [TBD].',
       pastPlaceholderTitle: '[TBD] Exhibition title',
       pastPlaceholderDate: '[TBD]',

@@ -1,7 +1,133 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Neutral portrait placeholder">
-  <rect width="800" height="1000" fill="#F0EFEB"/>
-  <rect x="0" y="0" width="800" height="1000" fill="#E4EDE9"/>
-  <circle cx="400" cy="390" r="148" fill="#2F5D50"/>
-  <path d="M186 930c24-196 92-312 214-312s190 116 214 312H186z" fill="#1E3F36"/>
-  <circle cx="400" cy="390" r="148" fill="none" stroke="#1E3F36" stroke-width="0"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="水墨筆韻意象">
+<defs>
+  <filter id="paper" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.42  0 0 0 0 0.36  0 0 0 0 0.26  0 0 0 0.07 0"/>
+  </filter>
+  <filter id="fibers" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.08" numOctaves="2" seed="3" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.47  0 0 0 0 0.34  0 0 0 0.05 0"/>
+  </filter>
+  <radialGradient id="b-bg" cx="50%" cy="40%" r="75%">
+    <stop offset="0" stop-color="#FBF9F3"/><stop offset="0.7" stop-color="#F4F0E7"/><stop offset="1" stop-color="#E9E2D3"/>
+  </radialGradient>
+  <radialGradient id="b-moon" cx="46%" cy="42%" r="58%">
+    <stop offset="0" stop-color="#2F5D50" stop-opacity="0.17"/>
+    <stop offset="0.72" stop-color="#2F5D50" stop-opacity="0.09"/>
+    <stop offset="1" stop-color="#2F5D50" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="b-hair" cx="40%" cy="32%" r="75%">
+    <stop offset="0" stop-color="#3C3B37"/><stop offset="0.6" stop-color="#2A2A28"/><stop offset="1" stop-color="#1E2421"/>
+  </radialGradient>
+  <linearGradient id="b-robe" x1="0" y1="0" x2="0.9" y2="1">
+    <stop offset="0" stop-color="#234A3F"/><stop offset="0.45" stop-color="#2F5D50"/><stop offset="1" stop-color="#4C7A69"/>
+  </linearGradient>
+  <linearGradient id="b-robe2" x1="1" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1E3F36" stop-opacity="0.55"/><stop offset="1" stop-color="#2F5D50" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="b-handle" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#8A3424"/><stop offset="1" stop-color="#B8955A"/>
+  </linearGradient>
+  <linearGradient id="b-fade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0.78" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <mask id="b-bottom"><rect width="800" height="1000" fill="url(#b-fade)"/></mask>
+  <filter id="b-ink" x="-15%" y="-15%" width="130%" height="130%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+    <feGaussianBlur stdDeviation="1.4"/>
+  </filter>
+  <filter id="b-ink2" x="-15%" y="-15%" width="130%" height="130%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="9" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/>
+    <feGaussianBlur stdDeviation="0.8"/>
+  </filter>
+  <filter id="b-bleed" x="-25%" y="-25%" width="150%" height="150%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="6" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="30" xChannelSelector="R" yChannelSelector="G"/>
+    <feGaussianBlur stdDeviation="9"/>
+  </filter>
+  <filter id="b-dry" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+    <feColorMatrix in="g" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -0.45 0.42" result="fly"/>
+    <feComposite in="SourceGraphic" in2="fly" operator="out"/>
+  </filter>
+  <filter id="b-gran" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="2" seed="5" result="g"/>
+    <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.9  0 0 0 0 0.95  0 0 0 0 0.9  0 0 0 -0.5 0.42" result="gr"/>
+    <feComposite in="gr" in2="SourceGraphic" operator="in" result="gr2"/>
+    <feBlend in="SourceGraphic" in2="gr2" mode="screen"/>
+  </filter>
+</defs>
+<rect width="800" height="1000" fill="url(#b-bg)"/>
+<rect width="800" height="1000" filter="url(#fibers)"/>
+<rect width="800" height="1000" filter="url(#paper)"/>
+
+<!-- moon disc wash -->
+<circle cx="440" cy="420" r="270" fill="url(#b-moon)" filter="url(#b-bleed)"/>
+<circle cx="440" cy="420" r="236" fill="none" stroke="#B8955A" stroke-opacity="0.38" stroke-width="1.6"/>
+
+<g mask="url(#b-bottom)">
+  <!-- robe: one broad loaded brushstroke, shoulders sloping, fading toward bottom -->
+  <g>
+    <path d="M170 1000
+             L 176 880
+             C 180 770, 206 700, 262 664
+             C 300 640, 336 630, 356 606
+             L 444 606
+             C 464 630, 502 640, 540 664
+             C 596 700, 622 770, 626 880
+             L 632 1000 Z" fill="url(#b-robe)" filter="url(#b-ink)"/>
+  </g>
+  <!-- darker ink pooling on left of robe -->
+  <path d="M176 880 C 180 770, 206 700, 262 664 C 290 646, 318 636, 340 620 C 300 700, 270 840, 262 1000 L 176 1000 Z" fill="url(#b-robe2)" filter="url(#b-ink)"/>
+
+  <!-- neck -->
+  <path d="M368 520 L 364 606 C 380 626, 420 626, 436 606 L 432 520 Z" fill="#2A2A28" filter="url(#b-ink2)"/>
+
+  <!-- hair mass: back of head incl. nape -->
+  <path d="M292 420
+           C 288 330, 340 286, 400 286
+           C 462 286, 512 330, 508 420
+           C 506 470, 494 520, 470 548
+           C 446 566, 354 566, 330 548
+           C 306 520, 294 470, 292 420 Z" fill="url(#b-hair)" filter="url(#b-ink2)"/>
+  <!-- bun -->
+  <ellipse cx="400" cy="282" rx="58" ry="40" fill="url(#b-hair)" filter="url(#b-ink2)"/>
+  <!-- hair sheen strokes -->
+  <g filter="url(#b-dry)" opacity="0.55">
+    <path d="M318 400 C 330 340, 372 314, 420 312" fill="none" stroke="#7A786E" stroke-width="5" stroke-linecap="round"/>
+    <path d="M336 372 C 350 336, 384 322, 414 322" fill="none" stroke="#8C8A80" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- hairpin -->
+  <path d="M352 276 L 486 258" stroke="#C9A86A" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="491" cy="257" r="7" fill="#B5452F"/>
+
+  <!-- collar: crossed lapels, pale rice-paper lines -->
+  <path d="M356 608 C 372 652, 392 690, 428 724" fill="none" stroke="#F6F1E6" stroke-opacity="0.75" stroke-width="7" stroke-linecap="round"/>
+  <path d="M444 608 C 430 654, 412 690, 378 722" fill="none" stroke="#173329" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round"/>
+  <!-- sleeve fold -->
+  <path d="M236 760 C 262 800, 276 880, 274 980" fill="none" stroke="#173329" stroke-opacity="0.25" stroke-width="4" stroke-linecap="round" filter="url(#b-ink2)"/>
+</g>
+
+<!-- painter's brush leaning at right, behind/beside shoulder -->
+<g transform="rotate(14 660 700)">
+  <rect x="652" y="520" width="13" height="250" rx="6.5" fill="url(#b-handle)"/>
+  <rect x="649" y="766" width="19" height="16" rx="2" fill="#C9A86A"/>
+  <path d="M648 782 C 646 816, 652 846, 658 870 C 665 846, 670 816, 668 782 Z" fill="#262624" filter="url(#b-ink2)"/>
+  <path d="M656 800 C 656 826, 657 846, 658 862" stroke="#5A5850" stroke-width="2" opacity="0.6"/>
+</g>
+
+<!-- pigment dish with malachite -->
+<g>
+  <ellipse cx="190" cy="812" rx="66" ry="22" fill="#F3EDE0" stroke="#B8955A" stroke-width="2.2"/>
+  <ellipse cx="190" cy="810" rx="44" ry="12" fill="#2F5D50" opacity="0.85"/>
+  <ellipse cx="180" cy="807" rx="16" ry="4.5" fill="#7FA694" opacity="0.55"/>
+</g>
+
+<!-- cinnabar seal -->
+<g transform="translate(132 190) rotate(-3)">
+  <rect x="-27" y="-27" width="54" height="54" rx="4" fill="#B5452F" opacity="0.92"/>
+  <text x="0" y="2" text-anchor="middle" dominant-baseline="central" font-family="'Noto Serif CJK TC',serif" font-weight="700" font-size="31" fill="#FBF6EE">藝</text>
+</g>
 </svg>

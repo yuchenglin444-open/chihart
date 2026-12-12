@@ -30,6 +30,17 @@ const awards = lang === 'zh' ? d.awardsZh : d.awardsEn;
 const exhibitions = lang === 'zh' ? d.exhibitionsZh : d.exhibitionsEn;
 const contact = lang === 'zh' ? d.contactZh : d.contactEn;
 const hasResume = ![education, awards, exhibitions].every((v) => isPlaceholder(v));
+const resumeSections = [
+  { key: 'education', label: t.members.educationLabel, text: education },
+  { key: 'awards', label: t.members.awardsLabel, text: awards },
+  { key: 'exhibitions', label: t.members.exhibitionsLabel, text: exhibitions },
+].filter((s) => !isPlaceholder(s.text));
+// Desktop CV frame: top row = 學經歷 | 得獎, bottom row = 展歷 spanning the full width.
+const resumeTop = resumeSections.filter((s) => s.key !== 'exhibitions');
+const resumeExh = resumeSections.find((s) => s.key === 'exhibitions');
+const exhLines = resumeExh ? resumeExh.text.split('\n').map((l) => l.trim()).filter(Boolean) : [];
+// Long line-based exhibition lists read better as a balanced two-column inner list on wide screens.
+const exhTwoCol = exhLines.length >= 6;
 const qrSrc = asset(`/qr/${entry.id}.png`);
 const workCaption = (work: (typeof d.works)[number]) => {
   const title = lang === 'zh' ? work.titleZh : work.titleEn;
@@ -61,7 +72,7 @@ const works = d.works.map((work) => {
           <div class="overflow-hidden rounded-[2px] border border-[var(--color-line)] bg-[var(--color-azurite-soft)] lg:col-span-4" data-reveal>
             <img src={asset(d.portrait)} alt={name} class="aspect-[4/5] w-full object-cover" />
           </div>
-          <div class="lg:col-span-5" data-reveal data-reveal-delay="1">
+          <div class="lg:col-span-8" data-reveal data-reveal-delay="1">
             <span class="eyebrow">{t.members.eyebrow}</span>
             <h1 class="mt-2 text-2xl sm:text-3xl">{name}</h1>
             {!isPlaceholder(role) && <p class="mt-3 text-lg text-[var(--color-muted)]">{t.members.roleLabel}：{role}</p>}
@@ -79,12 +90,6 @@ const works = d.works.map((work) => {
             </div>
             )}
           </div>
-          <aside class="rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)] p-6 lg:col-span-3" data-reveal data-reveal-delay="2">
-            <h2 class="text-lg">{t.members.qrLabel}</h2>
-            <p class="mt-2 text-sm text-[var(--color-muted)]">{t.members.qrHelp}</p>
-            <img src={qrSrc} alt={`${name} QR code`} class="mt-5 w-full max-w-[220px] border border-[var(--color-line)] bg-white p-2" />
-            <a href={qrSrc} download={`${entry.id}-qr.png`} class="btn btn-primary mt-5 w-full">{t.cta.downloadQr}</a>
-          </aside>
         </div>
       </div>
     </header>
@@ -92,23 +97,31 @@ const works = d.works.map((work) => {
     {hasResume && (
     <section class="wrap py-16" data-reveal>
       <h2 class="text-3xl">{t.members.resumeLabel}</h2>
-      <dl class="mt-8 grid gap-8 md:grid-cols-3">
-        {!isPlaceholder(education) && (
-        <div class="rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)] p-6">
-          <dt class="text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-ochre)]">{t.members.educationLabel}</dt>
-          <dd class="mt-3 whitespace-pre-line text-[var(--color-ink-soft)]">{education}</dd>
+      <dl
+        class:list={[
+          'resume-grid mt-8 grid gap-8',
+          resumeTop.length === 2 ? 'resume-top-2' : '',
+          resumeTop.length > 0 && resumeExh ? 'resume-has-both' : '',
+        ]}
+      >
+        {resumeTop.map((sec) => (
+        <div class="resume-col rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)] p-6">
+          <dt class="resume-label text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-ochre)]">{sec.label}</dt>
+          <dd class="mt-3 whitespace-pre-line text-[var(--color-ink-soft)]">{sec.text}</dd>
         </div>
-        )}
-        {!isPlaceholder(awards) && (
-        <div class="rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)] p-6">
-          <dt class="text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-ochre)]">{t.members.awardsLabel}</dt>
-          <dd class="mt-3 whitespace-pre-line text-[var(--color-ink-soft)]">{awards}</dd>
-        </div>
-        )}
-        {!isPlaceholder(exhibitions) && (
-        <div class="rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)] p-6">
-          <dt class="text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-ochre)]">{t.members.exhibitionsLabel}</dt>
-          <dd class="mt-3 whitespace-pre-line text-[var(--color-ink-soft)]">{exhibitions}</dd>
+        ))}
+        {resumeExh && (
+        <div class="resume-col resume-exh rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)] p-6">
+          <dt class="resume-label text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-ochre)]">{resumeExh.label}</dt>
+          {exhTwoCol ? (
+          <dd class="mt-3 text-[var(--color-ink-soft)]">
+            <ul class="resume-exh-list" style={`--exh-rows: ${Math.ceil(exhLines.length / 2)};`}>
+              {exhLines.map((line) => <li>{line}</li>)}
+            </ul>
+          </dd>
+          ) : (
+          <dd class="mt-3 whitespace-pre-line text-[var(--color-ink-soft)]">{resumeExh.text}</dd>
+          )}
         </div>
         )}
       </dl>
@@ -129,5 +142,88 @@ const works = d.works.map((work) => {
       </div>
     </section>
     )}
+
+    <section class="member-qr border-t border-[var(--color-line)]" aria-label={lang === 'zh' ? `${name} 個人頁 QR code` : `${name} Personal Page QR Code`}>
+      <div class="wrap flex justify-center py-12 sm:py-14" data-reveal>
+        <aside class="rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)] p-6">
+            <h2 class="text-lg">{lang === 'zh' ? `${name} 個人頁 QR code` : `${name} Personal Page QR Code`}</h2>
+            <p class="mt-2 text-sm text-[var(--color-muted)]">{t.members.qrHelp}</p>
+            <img src={qrSrc} alt={`${name} QR code`} class="mt-5 w-full max-w-[220px] border border-[var(--color-line)] bg-white p-2" />
+            <a href={qrSrc} download={`${entry.id}-qr.png`} class="btn btn-primary mt-5 w-full">{t.cta.downloadQr}</a>
+          </aside>
+      </div>
+    </section>
   </article>
 </Layout>
+
+<style>
+  /* Desktop (>= md): ONE outer frame.
+     Top row: 學經歷 | 得獎 (thin vertical divider). Bottom row: 展歷 full width (thin horizontal divider).
+     Mobile (< md) keeps the original stacked cards untouched. */
+  .resume-exh-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .resume-exh-list li + li {
+    margin-top: 0.35rem;
+  }
+  @media (min-width: 48rem) {
+    .resume-grid {
+      gap: 0;
+      grid-template-columns: minmax(0, 1fr);
+      overflow: hidden;
+      border: 1px solid var(--color-line);
+      border-radius: 2px;
+      background: var(--color-surface);
+    }
+    .resume-grid.resume-top-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .resume-col {
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      padding: 1.75rem 2.25rem 2rem;
+    }
+    .resume-top-2 .resume-col:not(.resume-exh) + .resume-col:not(.resume-exh) {
+      border-left: 1px solid var(--color-line);
+    }
+    .resume-exh {
+      grid-column: 1 / -1;
+      border-left: 0;
+    }
+    .resume-has-both .resume-exh {
+      border-top: 1px solid var(--color-line);
+    }
+    /* Hairline directly under each section label */
+    .resume-label {
+      padding-bottom: 0.7rem;
+      border-bottom: 1px solid var(--color-line);
+    }
+    .resume-col dd {
+      margin-top: 1rem;
+    }
+  }
+  @media (min-width: 64rem) {
+    .resume-exh-list {
+      display: grid;
+      grid-auto-flow: column;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: repeat(var(--exh-rows), auto);
+      column-gap: 3rem;
+      row-gap: 0.35rem;
+    }
+    .resume-exh-list li + li {
+      margin-top: 0;
+    }
+  }
+  .member-qr aside img {
+    margin-inline: auto;
+  }
+  .member-qr aside {
+    width: 100%;
+    max-width: 22rem;
+    text-align: center;
+  }
+</style>

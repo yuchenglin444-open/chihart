@@ -5,6 +5,7 @@ import ArtworkGallery from '../../../components/ArtworkGallery.astro';
 import { ui, localizedPath, asset, isLang } from '../../../i18n/ui';
 import { artworkSrc, artworkAlt } from '../../../lib/media';
 import { isPlaceholder } from '../../../lib/placeholders';
+import PastExhibitions from '../../../components/PastExhibitions.astro';
 
 export async function getStaticPaths() {
   const items = await getCollection('exhibitions');
@@ -38,6 +39,12 @@ const works = d.artworks.map((work) => {
     caption: workTitle,
   };
 });
+const posterSrc = d.poster ? asset(d.poster) : null;
+const posterAlt = lang === 'zh' ? d.posterAltZh ?? title : d.posterAltEn ?? title;
+const detailRows = d.details.map((row) => ({
+  label: lang === 'zh' ? row.labelZh : row.labelEn,
+  value: lang === 'zh' ? row.valueZh : row.valueEn,
+}));
 const documentSections = d.documents.map((section) => ({
   heading: lang === 'zh' ? section.headingZh : section.headingEn,
   items: section.items.map((item) => {
@@ -58,6 +65,54 @@ const documentSections = d.documents.map((section) => ({
       </div>
     </header>
 
+    {posterSrc && (
+      <section class="wrap grid gap-10 py-12 sm:py-16 lg:grid-cols-12 lg:gap-14" data-reveal>
+        <div class="lg:col-span-5" data-lightbox-group={`exhibition-poster-${entry.id}`}>
+          <figure class="overflow-hidden rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)] lg:sticky lg:top-24">
+            <button
+              type="button"
+              class="block w-full cursor-zoom-in"
+              data-lightbox-item
+              data-lightbox-src={posterSrc}
+              data-lightbox-alt={posterAlt}
+              data-lightbox-caption={posterAlt}
+            >
+              <img src={posterSrc} alt={posterAlt} decoding="async" class="h-auto w-full object-contain" />
+            </button>
+            <figcaption class="px-4 py-3 text-left text-sm leading-relaxed text-[var(--color-muted)]">{posterAlt}</figcaption>
+          </figure>
+        </div>
+        <div class="lg:col-span-7">
+          <h2 class="text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-ochre)]">{t.exhibitions.detailsLabel}</h2>
+          <dl class="mt-4 divide-y divide-[var(--color-line)] rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)]">
+            {detailRows.map((row) => (
+              <div class="grid gap-1 px-5 py-4 sm:grid-cols-[8rem_1fr] sm:gap-6">
+                <dt class="text-sm font-bold tracking-[0.08em] text-[var(--color-ochre)]">{row.label}</dt>
+                <dd class="text-lg leading-relaxed text-[var(--color-ink-soft)]">{row.value}</dd>
+              </div>
+            ))}
+          </dl>
+          <div class="mt-8 text-lg leading-relaxed text-[var(--color-ink-soft)] [&_p+p]:mt-4">
+            <Content />
+          </div>
+          {d.artists.length > 0 && (
+            <div class="mt-10">
+              <h2 class="text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-ochre)]">
+                {t.exhibitions.artistsLabel}（{d.artists.length}{lang === 'zh' ? ' 位' : ''}）
+              </h2>
+              <ul class="mt-4 grid grid-cols-3 gap-2 sm:grid-cols-4 xl:grid-cols-5">
+                {d.artists.map((name) => (
+                  <li class="rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)] px-3 py-2 text-center text-base text-[var(--color-ink-soft)]">{name}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      </section>
+    )}
+
+    {!posterSrc && (
+    <>
     <section class="wrap grid gap-8 py-16 md:grid-cols-3">
       <div class="rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)] p-6" data-reveal>
         <h2 class="text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-ochre)]">{t.exhibitions.datesLabel}</h2>
@@ -76,6 +131,8 @@ const documentSections = d.documents.map((section) => ({
     <section class="wrap-narrow pb-8 text-lg leading-relaxed text-[var(--color-ink-soft)] [&_p+p]:mt-4" data-reveal>
       <Content />
     </section>
+    </>
+    )}
 
     {documentSections.length > 0 && (
       <section class="wrap pb-16" data-reveal>
@@ -123,5 +180,6 @@ const documentSections = d.documents.map((section) => ({
       <p class="mt-4 max-w-2xl text-lg text-[var(--color-ink-soft)]">{related}</p>
     </section>
     )}
+    <PastExhibitions lang={lang} excludeId={entry.id} band />
   </article>
 </Layout>

@@ -92,6 +92,13 @@ const exhibitions = defineCollection({
     artworks: z.array(workSchema).default([]),
     documents: z.array(documentSectionSchema).default([]),
     startDate: z.coerce.date().optional(),
+    poster: z.string().optional(),
+    posterAltZh: z.string().optional(),
+    posterAltEn: z.string().optional(),
+    details: z
+      .array(z.object({ labelZh: z.string(), labelEn: z.string(), valueZh: z.string(), valueEn: z.string() }))
+      .default([]),
+    artists: z.array(z.string()).default([]),
     relatedEventsZh: z.string(),
     relatedEventsEn: z.string(),
   }),

@@ -1,0 +1,55 @@
+---
+import { getCollection } from 'astro:content';
+import { ui, localizedPath, asset, isLang } from '../i18n/ui';
+import { artworkSrc, artworkAlt } from '../lib/media';
+
+interface Props {
+  lang: 'zh' | 'en';
+  /** Exhibition id to leave out (the page currently being viewed). */
+  excludeId?: string;
+  /** Wrap in a tinted full-width band (used at the bottom of detail pages). */
+  band?: boolean;
+}
+const { lang, excludeId, band = false } = Astro.props;
+const t = ui[lang];
+const past = (await getCollection('exhibitions'))
+  .filter((item) => item.data.status === 'past' && item.id !== excludeId)
+  .sort((a, b) => (b.data.startDate?.valueOf() ?? 0) - (a.data.startDate?.valueOf() ?? 0));
+---
+
+{past.length > 0 && (
+  <section class={band ? 'border-t border-[var(--color-line)] bg-[var(--color-paper-deep)]' : ''} aria-labelledby="past-exhibitions-heading">
+    <div class={band ? 'wrap py-16' : ''}>
+      <div data-reveal>
+        <h2 id="past-exhibitions-heading" class="text-3xl">{t.exhibitions.previousTitle}</h2>
+        <p class="mt-2 text-[var(--color-muted)]">{t.exhibitions.previousLede}</p>
+      </div>
+      <ul class="mt-8 grid gap-4 lg:grid-cols-2">
+        {past.map((raw, i) => {
+          const title = lang === 'zh' ? raw.data.titleZh : raw.data.titleEn;
+          const venue = lang === 'zh' ? raw.data.venueZh : raw.data.venueEn;
+          const dates = lang === 'zh' ? raw.data.dateLabelZh : raw.data.dateLabelEn;
+          const thumb = raw.data.poster ?? raw.data.hero;
+          return (
+            <li data-reveal data-reveal-delay={String((i % 2) + 1)}>
+              <a
+                href={localizedPath(`/exhibitions/${raw.id}`, lang)}
+                class="card-hover flex h-full gap-4 rounded-[2px] border border-[var(--color-line)] bg-[var(--color-surface)] p-3 sm:gap-5 sm:p-4"
+              >
+                <div class="aspect-[3/4] w-20 shrink-0 overflow-hidden rounded-[2px] border border-[var(--color-line)] bg-[var(--color-paper-deep)] sm:w-24">
+                  <img src={asset(artworkSrc(thumb))} alt={artworkAlt(lang, thumb, title)} loading="lazy" decoding="async" class="h-full w-full object-cover object-top" />
+                </div>
+                <div class="flex min-w-0 flex-col justify-center">
+                  <h3 class="text-lg leading-snug sm:text-xl">{title}</h3>
+                  <p class="mt-2 text-sm text-[var(--color-muted)]">{dates}</p>
+                  <p class="mt-1 text-sm text-[var(--color-ink-soft)]">{venue}</p>
+                  <span class="mt-3 text-sm link-underline">{t.cta.learnMore} →</span>
+                </div>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  </section>
+)}
