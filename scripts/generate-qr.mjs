@@ -28,7 +28,7 @@ for (const slug of slugs) {
     width: 640,
     margin: 2,
     errorCorrectionLevel: 'M',
-    color: { dark: '#2F5D50', light: '#FFFFFF' },
+    color: { dark: '#000000', light: '#FFFFFF' },
   });
   console.log(`QR ${slug} → ${url}`);
 }
