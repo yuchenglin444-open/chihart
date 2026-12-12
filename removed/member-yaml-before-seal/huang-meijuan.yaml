@@ -1,0 +1,79 @@
+order: 25
+nameZh: "黃美娟"
+nameEn: "Maggie Huang"
+lineName: "黃美娟"
+titleZh: 會員
+titleEn: Member
+bioZh: |
+  一直以來熱愛欣賞藝文作品，卻未曾想過自己也能提筆創作。2025 年因緣際會接觸綠水畫會高雄七賢教室，在陳嬋娟理事長的引領與鼓勵下，正式開啟膠彩繪畫之旅。從過去僅在數位載體塗鴉，到從零開始學習礦物顏料的層層堆疊，對我而言既新鮮又充滿挑戰。透過膠彩溫潤細膩的質地，我學會放慢腳步、細察生活之美。每一次提筆都是自我探索，每一幅作品都是學習與成長的印記，期許未來持續在色彩與筆觸間，傳遞內心的寧靜與力量。
+bioEn: |
+  I have always loved looking at art, yet never imagined that I could pick up a brush and create myself. In 2025, by chance, I came into contact with the Kaohsiung Qixian classroom of the Green Water Painting Association, and under the guidance and encouragement of chairwoman Chen Chan-juan, I formally began my journey in gouache (jiaocai) painting. Going from doodling on digital devices to learning from scratch the layered build-up of mineral pigments has been both fresh and full of challenges for me. Through the gentle, delicate texture of gouache, I have learned to slow down and observe the beauty of everyday life closely. Each time I take up the brush is an exploration of myself, and each work is a mark of learning and growth. I hope to keep conveying inner calm and strength through color and brushstroke in the future.
+educationZh: |
+  出生年：1966
+  師承：陳嬋娟 老師（綠水畫會高雄七賢教室）
+  現任職務：
+  高雄市膠彩藝術發展協會 會員
+  慎思群創力顧問有限公司 經理
+  勞動部勞動力發展署 TTQS 專案輔導顧問／講師
+  勞動部勞動力發展署 共通核心職能課程講師
+  中華人事主管協會 專任講師
+educationEn: |
+  Year of birth: 1966
+  Teacher: teacher Chen Chan-juan (Green Water Painting Association, Kaohsiung Qixian classroom)
+  Current positions:
+  Member, Kaohsiung Gouache Painting Arts Association
+  Manager, Shensi Qunchuangli Consulting Co., Ltd.
+  TTQS project consulting advisor / lecturer, Workforce Development Agency, Ministry of Labor
+  Common core competency course lecturer, Workforce Development Agency, Ministry of Labor
+  Full-time lecturer, Chinese Human Resources Executives Association
+awardsZh: 【待補】
+awardsEn: "[TBD]"
+exhibitionsZh: |
+  2027 年：116 年全國膠彩大展
+  2026 年：2026「南山岩彩」膠彩聯展
+exhibitionsEn: |
+  2027: National Gouache Painting Exhibition (116 年全國膠彩大展)
+  2026: 2026 “南山岩彩” (Nanshan Mineral Pigment) Gouache Group Exhibition
+contactZh: 【待補】
+contactEn: "[TBD]"
+portrait: /images/members/huang-meijuan/portrait.jpg
+published: true
+works:
+  - src: /images/members/huang-meijuan/zhuguang-lanhai.jpg
+    titleZh: 逐光・藍海
+    titleEn: "Chasing the Light, Into the Blue"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
+    size: 20F
+    year: "2026"
+    statementZh: |
+      【作品賞析】
+      畫中以泰國傳統長尾船為主角，悠然停泊於湛藍海域，遠方島嶼與遼闊天空相互映襯。透過層層堆疊的藍色與溫潤的木船色調，營造出陽光、海風與自由交織的熱帶風情。船是旅程的起點，也是心靈的寄託，象徵追尋美好、勇敢啟程的生命姿態。
+    statementEn: |
+      About the work
+      A traditional Thai long-tail boat is the protagonist, resting serenely on a deep-blue sea, with distant islands and a vast sky setting each other off. Through layered blues and the warm tones of the wooden boat, the work evokes a tropical mood where sunlight, sea breeze, and freedom intertwine. The boat is the starting point of a journey and a place for the heart to rest, symbolizing a way of life that seeks out beauty and sets off bravely.
+  - src: /images/members/huang-meijuan/jingjing-zhanzhe-de-natian.jpg
+    titleZh: 靜靜站著的那一天
+    titleEn: "A Day of Stillness"
+    mediaZh: 膠彩畫
+    mediaEn: "Gouache (jiaocai)"
+    size: 31 × 42 cm
+    year: "2025"
+    statementZh: |
+      【作品賞析】
+      小鳥
+      只是穩穩地站著
+      這不是春天的熱鬧
+      也不是冬天的荒涼
+      而是一個過渡的時刻
+      當一切尚未明朗
+      但已經沒有後退
+    statementEn: |
+      About the work
+      The little bird
+      simply stands, steady
+      This is not the bustle of spring
+      nor the desolation of winter
+      but a moment of transition
+      when nothing is yet clear
+      yet there is already no turning back

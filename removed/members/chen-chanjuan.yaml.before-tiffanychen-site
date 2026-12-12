@@ -1,0 +1,82 @@
+order: 2
+nameZh: "陳嬋娟 Tiffany"
+nameEn: "Chen Chan-juan Tiffany"
+lineName: "陳嬋娟 Tiffany"
+titleZh: 【待補】
+titleEn: "[TBD]"
+bioZh: |
+  陳嬋娟，1953年生於台灣高雄，取得中國文化大學藝術碩士學位。專注於東方膠彩畫創作逾39年，發展出融合東西方傳統的個人藝術語言。
+
+  1999年移居美國後，拓展創作領域至肖像油畫與雕塑，並於紐約藝術學生聯盟進修。
+
+  【專業會員】
+  紐約藝術學生聯盟
+  台灣綠水畫會（會長）
+  台灣膠彩畫協會
+bioEn: |
+  Born in Kaohsiung, Taiwan in 1953, Tiffany Chen earned a Master's degree in Arts from Chinese Culture University. With over 39 years dedicated to Eastern gouache painting (膠彩畫), she has developed a deeply personal artistic language that bridges Eastern and Western traditions.
+
+  In 1999, she relocated to the United States, where she expanded her practice to include portrait oil painting and sculpture, studying at The Art Students League of New York.
+
+  Professional memberships:
+  The Art Students League of New York
+  Green Water Painting Society, Taiwan (Chairman)
+  Taiwan Gouache Painting Association
+educationZh: |
+  學歷：中國文化大學 藝術碩士
+  進修：紐約藝術學生聯盟（The Art Students League of New York）
+  經歷：專注東方膠彩畫創作逾39年；1999年移居美國，拓展至肖像油畫與雕塑
+educationEn: |
+  Education: Master's degree in Arts, Chinese Culture University
+  Further study: The Art Students League of New York
+  Career: Over 39 years dedicated to Eastern gouache painting; relocated to the United States in 1999 and expanded to portrait oil painting and sculpture
+awardsZh: |
+  1995年 南台灣區域藝術展《得獎》
+  1990年 全國膠彩畫競賽《獲獎》
+awardsEn: |
+  1995, Southern Taiwan Regional Art Exhibition, Award Winner
+  1990, National Gouache Painting Competition, Recognition
+exhibitionsZh: |
+  2024年｜花現心靈 個展
+  2023年｜走入花間 全新發現 非典型膠彩畫個展
+  2022年｜膠彩畫特展
+  2020年｜偶發的藝術 數位藝廊專題
+  2018年｜國際藝術展覽 台日交流展
+  2015年｜綠水畫會年度展覽
+  2012年｜台灣膠彩畫協會展覽
+  2008年｜肖像展 紐約藝術學生聯盟
+  2003年｜跨文化藝術交流 北美巡迴展
+  1999年｜惜別展 台灣高雄
+  1986年｜首次個展 高雄文化中心
+exhibitionsEn: |
+  2024, 花現心靈, Solo Exhibition
+  2023, 走入花間 全新發現, Non-typical Gouache Painting Solo Exhibition
+  2022, 膠彩畫特展, Gouache Painting Special Exhibition
+  2020, 偶發的藝術, Digital Gallery Feature
+  2018, International Art Exhibition, Taiwan and Japan
+  2015, Green Water Painting Society Annual Exhibition
+  2012, Taiwan Gouache Painting Association Exhibition
+  2008, Portrait Exhibition, The Art Students League of New York
+  2003, Cross-Cultural Art Exchange, North America Tour
+  1999, Farewell Exhibition, Kaohsiung, Taiwan
+  1986, First Solo Exhibition, Kaohsiung Cultural Center
+contactZh: |
+  個人網站：https://tiffanychen.site/
+  臉書：Tiffany Chen Art
+  電子郵件：t59122@gmail.com
+contactEn: |
+  Website: https://tiffanychen.site/
+  Facebook: Tiffany Chen Art
+  Email: t59122@gmail.com
+portrait: /images/placeholders/seals/seal-chen-chanjuan.svg
+published: true
+works:
+  - src: /gallery/Painting/645519242_122162384342978917_2190346166638670302_n.jpg
+    titleZh: 作品（作者【待補】）
+    titleEn: "Work (artist [TBD])"
+  - src: /gallery/Painting/640394848_122160419474978917_1837707706512633222_n.jpg
+    titleZh: 作品（作者【待補】）
+    titleEn: "Work (artist [TBD])"
+  - src: /gallery/Painting/605284380_122141063876978917_3146772505251699728_n.jpg
+    titleZh: 作品（作者【待補】）
+    titleEn: "Work (artist [TBD])"

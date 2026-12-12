@@ -2,12 +2,12 @@ order: 2
 nameZh: "陳嬋娟 Tiffany"
 nameEn: "Chen Chan-juan Tiffany"
 lineName: "陳嬋娟 Tiffany"
-titleZh: 【待補】
-titleEn: "[TBD]"
+titleZh: 理事長
+titleEn: "Chairperson"
 bioZh: |
   陳嬋娟，1953年生於台灣高雄，取得中國文化大學藝術碩士學位。專注於東方膠彩畫創作逾39年，發展出融合東西方傳統的個人藝術語言。
 
-  1999年移居美國後，拓展創作領域至肖像油畫與雕塑，並於紐約藝術學生聯盟進修。
+  1999年移居美國後，拓展創作領域至肖像油畫與雕塑，並於紐約藝術學生聯盟進修；近年更涉足漆畫創作，以「非典型」手法為膠彩畫注入新意。
 
   【專業會員】
   紐約藝術學生聯盟
@@ -16,7 +16,7 @@ bioZh: |
 bioEn: |
   Born in Kaohsiung, Taiwan in 1953, Tiffany Chen earned a Master's degree in Arts from Chinese Culture University. With over 39 years dedicated to Eastern gouache painting (膠彩畫), she has developed a deeply personal artistic language that bridges Eastern and Western traditions.
 
-  In 1999, she relocated to the United States, where she expanded her practice to include portrait oil painting and sculpture, studying at The Art Students League of New York.
+  In 1999, she relocated to the United States, where she expanded her practice to include portrait oil painting and sculpture, studying at The Art Students League of New York. In recent years she has also taken up lacquer painting, bringing a "non-typical" approach to gouache.
 
   Professional memberships:
   The Art Students League of New York
@@ -37,10 +37,9 @@ awardsEn: |
   1995, Southern Taiwan Regional Art Exhibition, Award Winner
   1990, National Gouache Painting Competition, Recognition
 exhibitionsZh: |
-  2024年｜花現心靈 個展
-  2023年｜走入花間 全新發現 非典型膠彩畫個展
-  2022年｜膠彩畫特展
-  2020年｜偶發的藝術 數位藝廊專題
+  2024年｜膠彩畫特展 工作坊主講 台北798畫廊
+  2024年｜偶發的藝術 數位藝廊專題報導
+  2023年｜《花現》非典型膠彩畫個展 文化大學華岡博物館
   2018年｜國際藝術展覽 台日交流展
   2015年｜綠水畫會年度展覽
   2012年｜台灣膠彩畫協會展覽
@@ -49,10 +48,9 @@ exhibitionsZh: |
   1999年｜惜別展 台灣高雄
   1986年｜首次個展 高雄文化中心
 exhibitionsEn: |
-  2024, 花現心靈, Solo Exhibition
-  2023, 走入花間 全新發現, Non-typical Gouache Painting Solo Exhibition
-  2022, 膠彩畫特展, Gouache Painting Special Exhibition
-  2020, 偶發的藝術, Digital Gallery Feature
+  2024, Gouache Painting Special Exhibition, workshop keynote, Taipei 798 Gallery
+  2024, Accidental Art (偶發的藝術), Digital Gallery feature
+  2023, Flower Manifestation (花現), Non-Typical Gouache Solo Exhibition, Huagang Museum, Chinese Culture University
   2018, International Art Exhibition, Taiwan and Japan
   2015, Green Water Painting Society Annual Exhibition
   2012, Taiwan Gouache Painting Association Exhibition
@@ -68,15 +66,66 @@ contactEn: |
   Website: https://tiffanychen.site/
   Facebook: Tiffany Chen Art
   Email: t59122@gmail.com
-portrait: /images/placeholders/placeholder-portrait-01.svg
+portrait: /images/members/chen-chanjuan/portrait.jpg
 published: true
 works:
-  - src: /gallery/Painting/645519242_122162384342978917_2190346166638670302_n.jpg
-    titleZh: 作品（作者【待補】）
-    titleEn: "Work (artist [TBD])"
-  - src: /gallery/Painting/640394848_122160419474978917_1837707706512633222_n.jpg
-    titleZh: 作品（作者【待補】）
-    titleEn: "Work (artist [TBD])"
-  - src: /gallery/Painting/605284380_122141063876978917_3146772505251699728_n.jpg
-    titleZh: 作品（作者【待補】）
-    titleEn: "Work (artist [TBD])"
+  - src: /images/members/chen-chanjuan/natural-selection.jpg
+    titleZh: 物競天擇
+    titleEn: "Natural Selection (物競天擇)"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
+  - src: /images/members/chen-chanjuan/foraging.jpg
+    titleZh: 覓食
+    titleEn: "Foraging (覓食)"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
+  - src: /images/members/chen-chanjuan/mothers-reminder.jpg
+    titleZh: 阿母的叮嚀
+    titleEn: "Mother's Reminder (阿母的叮嚀)"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
+  - src: /images/members/chen-chanjuan/hearts-yearning.jpg
+    titleZh: 心之嚮往
+    titleEn: "Heart's Yearning (心之嚮往)"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
+  - src: /images/members/chen-chanjuan/rhythm-of-life.jpg
+    titleZh: 生命的律動
+    titleEn: "Rhythm of Life (生命的律動)"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
+  - src: /images/members/chen-chanjuan/flower-discovery.jpg
+    titleZh: 花現 非典型膠彩畫
+    titleEn: "Flower Manifestation, Non-Typical Gouache (花現)"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
+  - src: /images/members/chen-chanjuan/flower-soul.jpg
+    titleZh: 花現心靈
+    titleEn: "Flowers of the Soul (花現心靈)"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
+  - src: /images/members/chen-chanjuan/flower-soul-no6.jpg
+    titleZh: 花現心靈 NO.6
+    titleEn: "Flowers of the Soul No. 6 (花現心靈 NO.6)"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
+  - src: /images/members/chen-chanjuan/flower-in-wind.jpg
+    titleZh: 風中花
+    titleEn: "Flower in the Wind (風中花)"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
+  - src: /images/members/chen-chanjuan/return.jpg
+    titleZh: 歸來
+    titleEn: "Return (歸來)"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
+  - src: /images/members/chen-chanjuan/essence.jpg
+    titleZh: 本質
+    titleEn: "Essence (本質)"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
+  - src: /images/members/chen-chanjuan/wild-lily-spring.jpg
+    titleZh: 野百合的春天
+    titleEn: "Spring of the Wild Lilies (野百合的春天)"
+    mediaZh: 膠彩
+    mediaEn: "Gouache (jiaocai)"
