@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="謝 姓名印記圓章">
+<defs>
+  <filter id="paper" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.42  0 0 0 0 0.36  0 0 0 0 0.26  0 0 0 0.07 0"/>
+  </filter>
+  <filter id="fibers" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.08" numOctaves="2" seed="3" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.47  0 0 0 0 0.34  0 0 0 0.05 0"/>
+  </filter>
+  <radialGradient id="a-bg" cx="50%" cy="44%" r="70%">
+    <stop offset="0" stop-color="#FBF8F1"/><stop offset="0.7" stop-color="#F5F0E6"/><stop offset="1" stop-color="#EBE3D3"/>
+  </radialGradient>
+  <radialGradient id="a-halo" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#2B2B2B" stop-opacity="0.16"/>
+    <stop offset="0.45" stop-color="#2F5D50" stop-opacity="0.11"/>
+    <stop offset="0.78" stop-color="#2F5D50" stop-opacity="0.04"/>
+    <stop offset="1" stop-color="#2F5D50" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="a-disc" cx="42%" cy="36%" r="70%">
+    <stop offset="0" stop-color="#FFFEFB"/><stop offset="1" stop-color="#F3EDE0"/>
+  </radialGradient>
+  <linearGradient id="a-ink" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#33332F"/><stop offset="1" stop-color="#1F2A26"/>
+  </linearGradient>
+  <filter id="a-rough" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="5" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="a-sealtex" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.35" numOctaves="2" seed="11" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 0.97  0 0 0 0 0.92  0 0 0 -0.9 0.62" result="holes"/>
+    <feComposite in="SourceGraphic" in2="holes" operator="out"/>
+  </filter>
+  <filter id="a-soft"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="800" height="1000" fill="url(#a-bg)"/>
+<rect width="800" height="1000" filter="url(#fibers)"/>
+<rect width="800" height="1000" filter="url(#paper)"/>
+<!-- ink-wash halo -->
+<ellipse cx="400" cy="480" rx="330" ry="330" fill="url(#a-halo)"/>
+<ellipse cx="392" cy="486" rx="300" ry="292" fill="#2B2B2B" opacity="0.035" filter="url(#a-soft)" transform="rotate(-8 400 480)"/>
+<!-- outer hairline frame (gallery mount) -->
+<rect x="44" y="44" width="712" height="912" fill="none" stroke="#B8955A" stroke-opacity="0.45" stroke-width="1.5"/>
+<!-- disc -->
+<circle cx="400" cy="470" r="236" fill="url(#a-disc)"/>
+<!-- double mineral hairline ring -->
+<circle cx="400" cy="470" r="236" fill="none" stroke="#B8955A" stroke-width="2.2"/>
+<circle cx="400" cy="470" r="222" fill="none" stroke="#2F5D50" stroke-opacity="0.55" stroke-width="1.2"/>
+<!-- tiny corner ticks on ring: subtle brush dots top -->
+<circle cx="400" cy="234" r="3" fill="#B8955A"/>
+<!-- surname -->
+<g fill="url(#a-ink)" role="img" aria-label="謝"><path d="M91 826 83 820C112 789 143 737 152 692C254 625 345 815 91 826ZM268 709 224 651H25L33 623H324C338 623 347 628 350 639C319 668 268 709 268 709ZM245 449 204 395H55L63 367H295C308 367 317 372 320 383C292 411 245 449 245 449ZM245 578 204 524H55L63 496H295C308 496 317 501 320 512C292 540 245 578 245 578ZM305 14V229C316 232 326 236 331 240L350 190C361 192 372 199 377 212C437 237 488 260 529 279V267C469 174 392 83 305 14ZM922 676 884 606V791C909 794 918 804 920 819L785 833V602H647L654 573H785V353C774 399 746 453 690 507L676 504L690 436L632 469L622 443V679C639 683 652 690 658 697L563 771L520 721H473C504 747 534 779 555 805C577 806 587 816 590 829L457 849C457 814 454 764 449 727L356 763V307L308 304L325 258L247 317L203 270H153L56 310V-77H70C109 -77 149 -56 149 -48V11H212V-39H228C259 -39 304 -17 305 -9V-6C391 39 466 97 529 160V40C529 27 526 21 510 21C494 21 421 26 421 26V12C458 6 476 -4 487 -17C499 -29 502 -51 504 -78C608 -69 622 -34 622 32V266C651 303 677 341 698 377C703 335 705 291 701 252C734 213 772 228 785 272V34C785 22 781 18 766 18C750 18 679 24 679 24V9C716 3 734 -7 745 -21C756 -35 760 -57 762 -87C869 -76 884 -39 884 30V573H966C979 573 988 578 991 589C968 623 922 676 922 676ZM529 322 450 315V433H529ZM212 39H149V241H212ZM529 460H450V564H529ZM529 592H450V693H529Z" transform="translate(242.236 588.323) scale(0.310559 -0.310559)"/></g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="邱 姓名印記圓章">
+<defs>
+  <filter id="paper" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.42  0 0 0 0 0.36  0 0 0 0 0.26  0 0 0 0.07 0"/>
+  </filter>
+  <filter id="fibers" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.08" numOctaves="2" seed="3" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.47  0 0 0 0 0.34  0 0 0 0.05 0"/>
+  </filter>
+  <radialGradient id="a-bg" cx="50%" cy="44%" r="70%">
+    <stop offset="0" stop-color="#FBF8F1"/><stop offset="0.7" stop-color="#F5F0E6"/><stop offset="1" stop-color="#EBE3D3"/>
+  </radialGradient>
+  <radialGradient id="a-halo" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#2B2B2B" stop-opacity="0.16"/>
+    <stop offset="0.45" stop-color="#2F5D50" stop-opacity="0.11"/>
+    <stop offset="0.78" stop-color="#2F5D50" stop-opacity="0.04"/>
+    <stop offset="1" stop-color="#2F5D50" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="a-disc" cx="42%" cy="36%" r="70%">
+    <stop offset="0" stop-color="#FFFEFB"/><stop offset="1" stop-color="#F3EDE0"/>
+  </radialGradient>
+  <linearGradient id="a-ink" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#33332F"/><stop offset="1" stop-color="#1F2A26"/>
+  </linearGradient>
+  <filter id="a-rough" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="5" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="a-sealtex" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.35" numOctaves="2" seed="11" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 0.97  0 0 0 0 0.92  0 0 0 -0.9 0.62" result="holes"/>
+    <feComposite in="SourceGraphic" in2="holes" operator="out"/>
+  </filter>
+  <filter id="a-soft"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="800" height="1000" fill="url(#a-bg)"/>
+<rect width="800" height="1000" filter="url(#fibers)"/>
+<rect width="800" height="1000" filter="url(#paper)"/>
+<!-- ink-wash halo -->
+<ellipse cx="400" cy="480" rx="330" ry="330" fill="url(#a-halo)"/>
+<ellipse cx="392" cy="486" rx="300" ry="292" fill="#2B2B2B" opacity="0.035" filter="url(#a-soft)" transform="rotate(-8 400 480)"/>
+<!-- outer hairline frame (gallery mount) -->
+<rect x="44" y="44" width="712" height="912" fill="none" stroke="#B8955A" stroke-opacity="0.45" stroke-width="1.5"/>
+<!-- disc -->
+<circle cx="400" cy="470" r="236" fill="url(#a-disc)"/>
+<!-- double mineral hairline ring -->
+<circle cx="400" cy="470" r="236" fill="none" stroke="#B8955A" stroke-width="2.2"/>
+<circle cx="400" cy="470" r="222" fill="none" stroke="#2F5D50" stroke-opacity="0.55" stroke-width="1.2"/>
+<!-- tiny corner ticks on ring: subtle brush dots top -->
+<circle cx="400" cy="234" r="3" fill="#B8955A"/>
+<!-- surname -->
+<g fill="url(#a-ink)" role="img" aria-label="邱"><path d="M223 458H348V119L223 96ZM29 63 94 -67C106 -64 115 -54 121 -42C335 40 479 103 575 151L573 164L460 141V458H555C568 458 579 463 582 474C544 512 479 568 479 568L422 487H223V667C328 684 435 714 504 742C536 733 557 737 568 749L423 850C383 806 305 744 231 699L113 752V76ZM586 759V-91H607C665 -91 700 -63 700 -55V730H815C800 642 768 510 746 438C816 365 844 280 844 204C844 170 834 151 816 141C809 137 802 136 792 136C777 136 736 136 712 136V123C740 118 759 107 768 96C778 80 783 34 783 -2C912 0 956 65 956 169C956 260 901 368 771 441C831 510 904 627 945 697C969 697 983 701 990 711L871 820L808 759H714L586 818Z" transform="translate(240.947 588.470) scale(0.312175 -0.312175)"/></g>
+</svg>
